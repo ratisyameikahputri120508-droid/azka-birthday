@@ -17,20 +17,24 @@ function TheBirthdayLetter() {
         <div className="app">
             <div className="paper">
                 <div className="letter">
-                    <p>Hi, happy birthday!</p>
+                    <p></p>
                     <p>
-                        u’re so amazing. u passed one more chapter in ur life. ik u can do it bcs i
-                        believe in you. see, you did it. i’m so proud of you. stay alive please, we need
-                        to catch up and celebrate our bday party in person. i miss you so much (hope you
-                        feel the same way). i’m still waiting your latest update, jut hit me through dm.
-                        u know exactly where to find me.
+                        happy birthday baby, di umur kamu yang sekarang,
+                        semoga kamu menjadi pribadi yang lebih baik dari sebelumnya, panjang umur,
+                        dipermudah segala urusannya, sehat selalu biar bisa bareng terus,
+                        semoga semua harapan yang kamu simpen selama ini bisa terwujud satu persatu,
+                        aku selalu dukung kamu dalam hal apapunn,
+                        jadi manusia yang semakin kuat buat ngadepin dunia diluar sana yaa,
+                        jangan kebanyakan nyalahin diri sendiri, semangat terus buat kedepannya sayang,
+                        buat mama kamu bangga sama pencapaian kamu nantiii
+                    
                     </p>
                     <p>
-                        once more, enjoy ur new journey. hope Allah bless you and let happiness comes to
-                        you in every single seconds.
+                        live well, i always pray for u here and of course.
+                        i always support whatever choice u make, as long as its good for u beloved.
                     </p>
-                    <p style={{ textAlign: "right" }}>with love,</p>
-                    <p style={{ textAlign: "right" }}>sky</p>
+                    <p style={{ textAlign: "right" }}></p>
+                    <p style={{ textAlign: "right" }}></p>
                 </div>
             </div>
 
@@ -38,22 +42,22 @@ function TheBirthdayLetter() {
                 <p>needs more?</p>
             </div>
             <div className="img-btn">
-                <button className="img-button" onClick={() => openPopup("img/thanks-letter.png")}>
+                <button className="img-button" onClick={() => openPopup("img/makasi.jpeg")}>
                     <img src="img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">thanks</span>
                 </button>
-                <button className="img-button" onClick={() => openPopup("img/sorry-letter.png")}>
+                <button className="img-button" onClick={() => openPopup("img/sowwy.jpeg")}>
                     <img src="img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">sorry</span>
                 </button>
             </div>
 
             <div className="img-btn">
-                <button className="img-button" onClick={() => openPopup("img/happy-letter.png")}>
+                <button className="img-button" onClick={() => openPopup("img/senengg.jpeg")}>
                     <img src="img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">happy</span>
                 </button>
-                <button className="img-button" onClick={() => openPopup("img/sad-letter.png")}>
+                <button className="img-button" onClick={() => openPopup("img/sadd.jpeg")}>
                     <img src="img/letter2.png" alt="letter" className="img-small"/>
                     <span className="btn-text">sad</span>
                 </button>
